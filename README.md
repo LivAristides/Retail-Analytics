@@ -269,7 +269,7 @@ README.md
 
 O projeto possui dashboards desenvolvidos no Power BI para análise de vendas.
 
-## Dashboard Executivo
+## Dashboard de Vendas
 
 > Inserir imagem
 
